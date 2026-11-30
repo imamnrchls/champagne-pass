@@ -1405,3 +1405,62 @@ a {
     transform: none;
   }
 }
+
+/* Buku tamu (Lembar Kabar): catatan keadaan, kartu check-in, ringkasan tunggal */
+.lk-gb-note {
+  margin: 20px auto 0;
+  max-width: 440px;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--text-muted, #6a5f58);
+}
+
+.lk-gb-note + .lk-btn {
+  display: flex;
+  margin: 14px auto 0;
+}
+
+.lk-checkin {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 440px;
+  margin: 20px auto 0;
+  padding: 16px;
+  border: 1px solid var(--line, rgba(176, 139, 106, 0.4));
+  border-radius: var(--radius, 8px);
+}
+
+.lk-checkin-qr {
+  flex: none;
+  width: 112px;
+  height: 112px;
+  border-radius: 6px;
+}
+
+.lk-checkin-text {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.lk-checkin-code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  overflow-wrap: anywhere;
+}
+
+.lk-checkin-note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-muted, #6a5f58);
+}
+
+.lk-wishes-summary--solo {
+  grid-template-columns: minmax(0, 160px);
+  justify-content: center;
+}

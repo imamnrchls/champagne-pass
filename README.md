@@ -34,3 +34,17 @@ Undangan pernikahan digital static HTML/CSS/Vanilla JS dengan **arsitektur 3 lap
 ## Hosting
 
 Siap deploy langsung ke Vercel (`vercel.json` sudah mengaktifkan `cleanUrls`) atau GitHub Pages tanpa proses build.
+
+## Integrasi Buku Tamu Lembar Kabar
+
+Dengan blok `guestbook`, ucapan dan RSVP tersimpan di buku tamu acara (Supabase), sehingga semua tamu melihat daftar yang sama, mempelai bisa memoderasi dan mengekspornya, dan tamu yang datang bisa check-in di kiosk dengan QR. Bila blok ini kosong, perilaku lama (penyimpanan lokal atau Google Apps Script) tidak berubah.
+
+```js
+guestbook: { url: "https://PROYEK.supabase.co", anonKey: "ANON_KEY", slug: "rizky-ayu", appUrl: "https://bukutamu.lembarkabar.web.id" }
+```
+
+Salin nilainya dari dasbor buku tamu, **Pengaturan > Integrasi undangan**. Acara perlu fitur `embed` (dan `rsvp` untuk konfirmasi kehadiran). `anonKey` adalah kunci publik Supabase yang memang boleh tampil di halaman. `slug` bawaannya `slug` di data undangan. Isi `appUrl` agar QR memuat tautan `/<slug>/u/<kode>`.
+
+- **Tautan personal**: bila `?to=` berbentuk kode tamu (6 atau 8 karakter; tab *QR undangan* di dasbor), sampul menyapa tamu dengan namanya, nama terisi otomatis, jumlah tamu dibatasi jatahnya, ucapan ditautkan ke kodenya, dan muncul kartu **Kode check-in** berisi QR untuk meja penerima tamu (hanya bila paket acara menyertakan QR). Kode tak dikenal dan nama biasa disapa seperti biasa.
+- Di mode ini ucapan wajib diisi, pilihan "Masih Ragu" disembunyikan (buku tamu hanya mengenal hadir atau tidak hadir), dan daftar ucapan menyegarkan diri tiap 30 detik. Bila acara belum mulai, sudah selesai, diarsipkan, atau fiturnya mati, formulir diganti kalimat singkat.
+- Halaman harus dibuka lewat `http(s)` (bukan `file://`). Berkas di `vendor/` (`guestbook-client.js`, `qrcode.mjs`) adalah salinan tanpa perubahan; jangan diedit.
