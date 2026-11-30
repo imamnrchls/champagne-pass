@@ -115,5 +115,16 @@ window.INVITATION_DATA = {
 
   // Opsional: URL Web App Google Apps Script (lihat apps-script.gs).
   // Jika kosong, RSVP & ucapan tersimpan sementara di localStorage browser (mode demo/offline).
-  rsvp_endpoint: ""
+  rsvp_endpoint: "",
+
+  // Buku tamu Lembar Kabar (opsional). Bila url + anonKey terisi, ucapan & RSVP disimpan di buku tamu
+  // bersama (bukan localStorage / Apps Script) dan ?to=KODE menyapa tamu + menampilkan QR check-in.
+  // Salin nilainya dari dasbor buku tamu: Pengaturan > Integrasi undangan. slug bawaannya `slug`.
+  // appUrl (opsional): alamat aplikasi buku tamu; QR lalu berisi tautan /<slug>/u/<kode>, bukan kode mentah.
+  guestbook: {
+    url: "",
+    anonKey: "",
+    slug: "",
+    appUrl: ""
+  }
 };
