@@ -107,8 +107,8 @@ window.INVITATION_DATA = {
 
   // Musik diunggah sendiri per undangan. Jika kosong, tombol musik tersembunyi tanpa error.
   musik: {
-    url: "",
-    judul: ""
+    url: "goldberg.mp3",
+    judul: "Goldberg Variations, BWV 988 - Variatio 19"
   },
 
   tampilkan_foto_mempelai: true,

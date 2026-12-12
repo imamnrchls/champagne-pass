@@ -1,0 +1,13 @@
+{
+  "title": "Goldberg Variations, BWV 988 - Variatio 19",
+  "composer": "J. S. Bach (public domain)",
+  "piano": "Kimiko Ishizaka",
+  "project": "https://opengoldbergvariations.org/",
+  "recording": "https://archive.org/details/OpenGoldbergVariations",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidence": "https://archive.org/metadata/OpenGoldbergVariations",
+  "source": "https://archive.org/download/OpenGoldbergVariations/KimikoIshizaka-J.s.Bach--open-GoldbergVariationsBwv988piano-20Variatio19A1Clav..mp3",
+  "sourceSHA256": "37c4ae5aa48e7b32fe2eb2a61322a6d1adbca6704b4228e454569c712ea89b25",
+  "edits": "Full recording, 1.4 s fade-in, MP3 128 kbps, looped during playback",
+  "sha256": "6755b431225ed27866322e8619f9e03eedd1cdc02a324e3f104ec7444d5a7850"
+}
